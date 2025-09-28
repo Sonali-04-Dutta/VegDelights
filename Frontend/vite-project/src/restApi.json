@@ -1,0 +1,199 @@
+{
+    "data": [
+        {"ourQualities" : [
+            {
+                "id": 1,
+                "image": "./quality_food.svg",
+                "title": "QUALITY FOOD",
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis repellendus officia qui repellat." 
+            },
+            {
+                "id": 2,
+                "image": "./super_taste.svg",
+                "title": "SUPER TASTE",
+                "description": "Lorem ipsum dolor sit amet consectetur, adipisicing sit amet elit. Sit voluptates quaerat pariatur." 
+            },
+            {
+                "id": 3,
+                "image": "./fast_delivery.svg",
+                "title": "FAST DELIVERY",
+                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis repellendus officia qui repellat." 
+            }
+        ],
+        "dishes": [
+
+            {
+                "id": 1,
+                "image": "./break1.jpg",
+                "title": "PANCAKE",
+                "category": "Breakfast"
+            },
+            {
+                "id": 2,
+                "image": "./break2.jpg",
+                "title": "OATMEAL",
+                "category": "Breakfast"
+            },
+            {
+                "id": 3,
+                "image": "./break3.jpg",
+                "title": "A BOWL OF SALAD",
+                "category": "Breakfast"
+            },
+            {
+                "id": 4,
+                "image": "./break4.jpg",
+                "title": "POHA",
+                "category": "Breakfast"
+            },
+            {
+                "id": 5,
+                "image": "./lunch1.jpg",
+                "title": "PANEER TANDOORI",
+                "category": "Lunch"
+            },
+            {
+                "id": 6,
+                "image": "./lunch2.jpg",
+                "title": "FRIED RICE WITH CHILI PANNER ",
+                "category": "Lunch"
+            },
+            {
+                "id": 7,
+                "image": "./lunch3.jpg",
+                "title": "RAJMA CHAWAL",
+                "category": "Lunch"
+            },
+            {
+                "id": 8,
+                "image": "./lunch4.jpg",
+                "title": "SHAHI VEG BIRIYANI",
+                "category": "Lunch"
+            },
+             {
+                "id": 9,
+                "image": "./dinner1.png",
+                "title": "PANEER TIKKA MASHALA WITH GARLIC NAAN",
+                "category": "Dinner"
+            },
+             {
+                "id": 10,
+                "image": "./dinner2.jpg",
+                "title": "PANEER ROLL",
+                "category": "Dinner"
+            },
+             {
+                "id": 11,
+                "image": "./dinner3.jpg",
+                "title": "VEG PIZZA",
+                "category": "Dinner"
+            },
+             {
+                "id": 12,
+                "image": "./dinner4.jpg",
+                "title": "VEG MOMO",
+                "category": "Dinner"
+            }
+        ],
+        "team": [
+            {
+                "id": 1,
+                "image": "./sonali.jpg",
+                "name": "SONALI DUTTA",
+                "designation": "Founder & Head Chef"
+            },
+            {
+                "id": 2,
+                "image": "./Ganga.jpg",
+                "name": "GANGA DUTTA",
+                "designation": "Sous Chef"
+            },
+            {
+                "id": 3,
+                "image": "./soma.jpg",
+                "name": "SOMA  DUTTA",
+                "designation": "Fast Food Chef"
+            },
+            {
+                "id": 4,
+                "image": "./saraswati.jpg",
+                "name": "SARASWATI DUTTA",
+                "designation": "Senior Chef"
+            }
+        ],
+        "testimonials": [
+            {
+                "id": 1,
+                "image": "./review1.png",
+                "description": "Morbi nulla nec dui lacus, in. Libero in pretium metus massa. Sodales dignissim vitae mauris varius faucibus. Eleifend dui, non laoreet ac luctus facilisis diam. Enim scelerisque vel at id viverra tellus.",
+                "rating": 4,
+                "userName": "Jane Cooper"
+            },
+            {
+                "id": 2,
+                "image": "./review2.png",
+                "description": "Tortor vel nunc netus pharetra enim, enim dolor mauris in. Sit nam fringilla in egestas. Libero condimentum quis in vulputate adipiscing venenatis augue. Venenatis faucibus.",
+                "rating": 4.5,
+                "userName": "Esther Howard"
+            },
+            {
+                "id": 3,
+                "image": "./review3.png",
+                "description": "Tortor vel nunc netus pharetra enim, enim dolor mauris in. Sit nam fringilla in egestas. Libero condimentum quis in vulputate adipiscing venenatis augue. Venenatis faucibus.",
+                "rating": 5,
+                "userName": "Guy Hawkins"
+            }
+        ],
+        "who_we_are": [
+            {
+                "id": 1,
+                "number": "4",
+                "title": "Restaurants"
+            },
+            {
+                "id": 2,
+                "number": "10",
+                "title": "Chef In Kitchen"
+            },
+            {
+                "id": 3,
+                "number": "05",
+                "title": "Years Of Experience"
+            },
+            {
+                "id": 4,
+                "number": "50",
+                "title": "Food Dishes"
+            }
+        ],
+        "navbarLinks": [
+            {
+                "id": 1,
+                "title": "HOME",
+                "link": "heroSection"
+            },
+            {
+                "id": 2,
+                "title": "ABOUT US",
+                "link": "about"
+            },
+            {
+                "id": 3,
+                "title": "SERVICES",
+                "link": "qualities"
+            },
+            {
+                "id": 4,
+                "title": "TEAM",
+                "link": "team"
+            },
+            {
+                "id": 5,
+                "title": "RESERVATION",
+                "link": "reservation"
+            }
+        ]
+    
+    } 
+    ]
+}
